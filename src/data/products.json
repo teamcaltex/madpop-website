@@ -1,0 +1,332 @@
+{
+  "popcorn": [
+    {
+      "id": "00",
+      "name": "Classic Salted",
+      "description": "Light, crisp and lightly salted. The classic, done right.",
+      "image": "/images/classic-salted-popcorn.webp",
+      "alt": "Classic Salted popcorn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Classic%20Salted%20popcorn.",
+      "enquiryLabel": "Enquire about Classic Salted popcorn"
+    },
+    {
+      "id": "01",
+      "name": "Tangy Tomato",
+      "description": "A zesty tomato tang on every fluffy pop.",
+      "image": "/images/tangy-tomato-popcorn.webp",
+      "alt": "Tangy Tomato popcorn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Tangy%20Tomato%20popcorn.",
+      "enquiryLabel": "Enquire about Tangy Tomato popcorn"
+    },
+    {
+      "id": "02",
+      "name": "Tomato Chilli",
+      "description": "Tangy tomato with a fiery chilli finish.",
+      "image": "/images/tomato-chilli-popcorn.webp",
+      "alt": "Tomato Chilli popcorn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Tomato%20Chilli%20popcorn.",
+      "enquiryLabel": "Enquire about Tomato Chilli popcorn"
+    },
+    {
+      "id": "03",
+      "name": "Cheese",
+      "description": "Rich, cheesy and impossible to stop at one.",
+      "image": "/images/cheese-popcorn.webp",
+      "alt": "Cheese popcorn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Cheese%20popcorn.",
+      "enquiryLabel": "Enquire about Cheese popcorn"
+    },
+    {
+      "id": "04",
+      "name": "Caramel",
+      "description": "Golden caramel coating with a sweet crunch.",
+      "image": "/images/caramel-popcorn.webp",
+      "alt": "Caramel popcorn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Caramel%20popcorn.",
+      "enquiryLabel": "Enquire about Caramel popcorn"
+    },
+    {
+      "id": "05",
+      "name": "Signature Caramel",
+      "description": "Our signature caramel, extra rich and extra crunchy.",
+      "image": "/images/signature-caramel-popcorn.webp",
+      "alt": "Signature Caramel popcorn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Signature%20Caramel%20popcorn.",
+      "enquiryLabel": "Enquire about Signature Caramel popcorn"
+    },
+    {
+      "id": "06",
+      "name": "Caramel Almond",
+      "description": "Golden caramel popcorn loaded with crunchy almonds.",
+      "image": "/images/caramel-almond-popcorn.webp",
+      "alt": "Caramel Almond popcorn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Caramel%20Almond%20popcorn.",
+      "enquiryLabel": "Enquire about Caramel Almond popcorn"
+    },
+    {
+      "id": "07",
+      "name": "Bacon & Cheddar",
+      "description": "Smoky bacon bits and melted cheddar over crunchy popcorn.",
+      "image": "/images/bacon-cheddar-popcorn.webp",
+      "alt": "Bacon & Cheddar popcorn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Bacon%20%26%20Cheddar%20popcorn.",
+      "enquiryLabel": "Enquire about Bacon & Cheddar popcorn"
+    },
+    {
+      "id": "08",
+      "name": "Baileys & Cream",
+      "description": "Baileys-flavoured popcorn with rich chocolate and sweet cream drizzle.",
+      "image": "/images/baileys-cream-popcorn.webp",
+      "alt": "Baileys & Cream popcorn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Baileys%20%26%20Cream%20popcorn.",
+      "enquiryLabel": "Enquire about Baileys & Cream popcorn"
+    },
+    {
+      "id": "09",
+      "name": "Caramel & Peanuts",
+      "description": "Caramel-coated popcorn tossed with crunchy peanuts.",
+      "image": "/images/caramel-popcorn-and-peanuts-in-a-striped-tub.webp",
+      "alt": "Caramel popcorn and peanuts in a striped tub",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Caramel%20%26%20Peanuts%20popcorn.",
+      "enquiryLabel": "Enquire about Caramel & Peanuts popcorn"
+    },
+    {
+      "id": "10",
+      "name": "Caramel Cashew",
+      "description": "Caramel popcorn with crunchy cashews.",
+      "image": "/images/caramel-cashew-popcorn-in-a-striped-tub.webp",
+      "alt": "Caramel Cashew popcorn in a striped tub",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Caramel%20Cashew%20popcorn.",
+      "enquiryLabel": "Enquire about Caramel Cashew popcorn"
+    },
+    {
+      "id": "11",
+      "name": "Caramel Butterscotch Fudge",
+      "description": "Caramel popcorn with a rich butterscotch fudge flavour.",
+      "image": "/images/caramel-butterscotch-fudge-popcorn-in-a-striped-tub.webp",
+      "alt": "Caramel Butterscotch Fudge popcorn in a striped tub",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Caramel%20Butterscotch%20Fudge%20popcorn.",
+      "enquiryLabel": "Enquire about Caramel Butterscotch Fudge popcorn"
+    },
+    {
+      "id": "12",
+      "name": "Caramel Apple",
+      "description": "Caramel popcorn with a bright apple flavour.",
+      "image": "/images/caramel-apple-popcorn-in-a-striped-tub.webp",
+      "alt": "Caramel Apple popcorn in a striped tub",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Caramel%20Apple%20popcorn.",
+      "enquiryLabel": "Enquire about Caramel Apple popcorn"
+    },
+    {
+      "id": "13",
+      "name": "Caramel Pecan",
+      "description": "Caramel popcorn with crunchy pecans.",
+      "image": "/images/caramel-pecan-popcorn-in-a-striped-tub.webp",
+      "alt": "Caramel Pecan popcorn in a striped tub",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Caramel%20Pecan%20popcorn.",
+      "enquiryLabel": "Enquire about Caramel Pecan popcorn"
+    },
+    {
+      "id": "14",
+      "name": "Golden Butter",
+      "description": "Popcorn with a glossy golden butter glaze.",
+      "image": "/images/golden-butter-popcorn-in-a-striped-tub.webp",
+      "alt": "Golden Butter popcorn in a striped tub",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Golden%20Butter%20popcorn.",
+      "enquiryLabel": "Enquire about Golden Butter popcorn"
+    },
+    {
+      "id": "15",
+      "name": "Butter Rum",
+      "description": "Popcorn with a rich butter rum flavour.",
+      "image": "/images/butter-rum-popcorn-in-a-striped-tub.webp",
+      "alt": "Butter Rum popcorn in a striped tub",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Butter%20Rum%20popcorn.",
+      "enquiryLabel": "Enquire about Butter Rum popcorn"
+    },
+    {
+      "id": "16",
+      "name": "Caramel & Chocolate Candy",
+      "description": "Caramel popcorn with pieces of chocolate candy.",
+      "image": "/images/caramel-chocolate-candy-popcorn-in-a-striped-tub.webp",
+      "alt": "Caramel & Chocolate Candy popcorn in a striped tub",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Caramel%20%26%20Chocolate%20Candy%20popcorn.",
+      "enquiryLabel": "Enquire about Caramel & Chocolate Candy popcorn"
+    }
+  ],
+  "sweetCorn": [
+    {
+      "id": "18",
+      "name": "Classic Salted",
+      "description": "Tender corn tossed with butter and a pinch of salt.",
+      "image": "/images/classic-salted-sweet-corn.webp",
+      "alt": "Classic Salted sweet corn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Classic%20Salted%20sweet%20corn.",
+      "enquiryLabel": "Enquire about Classic Salted sweet corn"
+    },
+    {
+      "id": "19",
+      "name": "Butter Salted",
+      "description": "Warm corn, melted butter and crunchy salt crystals.",
+      "image": "/images/butter-salted-sweet-corn.webp",
+      "alt": "Butter Salted sweet corn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Butter%20Salted%20sweet%20corn.",
+      "enquiryLabel": "Enquire about Butter Salted sweet corn"
+    },
+    {
+      "id": "20",
+      "name": "Lemon Butter",
+      "description": "Buttery corn with a bright zing of lemon.",
+      "image": "/images/lemon-butter-sweet-corn.webp",
+      "alt": "Lemon Butter sweet corn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Lemon%20Butter%20sweet%20corn.",
+      "enquiryLabel": "Enquire about Lemon Butter sweet corn"
+    },
+    {
+      "id": "21",
+      "name": "Chat Masala",
+      "description": "Warm corn tossed in tangy chat masala.",
+      "image": "/images/chat-masala-sweet-corn.webp",
+      "alt": "Chat Masala sweet corn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Chat%20Masala%20sweet%20corn.",
+      "enquiryLabel": "Enquire about Chat Masala sweet corn"
+    },
+    {
+      "id": "22",
+      "name": "Spicy Mix",
+      "description": "Chilli flakes and herbs for a spicy kick.",
+      "image": "/images/spicy-mix-sweet-corn.webp",
+      "alt": "Spicy Mix sweet corn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Spicy%20Mix%20sweet%20corn.",
+      "enquiryLabel": "Enquire about Spicy Mix sweet corn"
+    },
+    {
+      "id": "23",
+      "name": "Pepper",
+      "description": "Cracked black pepper over creamy corn.",
+      "image": "/images/pepper-sweet-corn.webp",
+      "alt": "Pepper sweet corn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Pepper%20sweet%20corn.",
+      "enquiryLabel": "Enquire about Pepper sweet corn"
+    },
+    {
+      "id": "24",
+      "name": "Cheese",
+      "description": "Melted cheese over tender, sweet corn.",
+      "image": "/images/cheese-sweet-corn.webp",
+      "alt": "Cheese sweet corn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Cheese%20sweet%20corn.",
+      "enquiryLabel": "Enquire about Cheese sweet corn"
+    },
+    {
+      "id": "25",
+      "name": "Cheese Masala",
+      "description": "Cheesy corn with a bold masala twist.",
+      "image": "/images/cheese-masala-sweet-corn.webp",
+      "alt": "Cheese Masala sweet corn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Cheese%20Masala%20sweet%20corn.",
+      "enquiryLabel": "Enquire about Cheese Masala sweet corn"
+    },
+    {
+      "id": "26",
+      "name": "Chilli Cheese",
+      "description": "Creamy cheese with fiery chilli flakes.",
+      "image": "/images/chilli-cheese-sweet-corn.webp",
+      "alt": "Chilli Cheese sweet corn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Chilli%20Cheese%20sweet%20corn.",
+      "enquiryLabel": "Enquire about Chilli Cheese sweet corn"
+    },
+    {
+      "id": "27",
+      "name": "Cheese Pepper",
+      "description": "Melted cheese and cracked black pepper.",
+      "image": "/images/cheese-pepper-sweet-corn.webp",
+      "alt": "Cheese Pepper sweet corn",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20enquire%20about%20Cheese%20Pepper%20sweet%20corn.",
+      "enquiryLabel": "Enquire about Cheese Pepper sweet corn"
+    }
+  ],
+  "desserts": [
+    {
+      "id": "31",
+      "name": "Choco Pie",
+      "description": null,
+      "image": "/images/chocolate-coated-choco-pie-with-a-cream-filling.webp",
+      "alt": "Chocolate-coated Choco Pie with a cream filling",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20know%20when%20Choco%20Pie%20will%20be%20available.",
+      "enquiryLabel": "Ask about Choco Pie"
+    },
+    {
+      "id": "32",
+      "name": "Muffin",
+      "description": null,
+      "image": "/images/golden-vanilla-muffins.webp",
+      "alt": "Golden vanilla muffins",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20know%20when%20Muffin%20will%20be%20available.",
+      "enquiryLabel": "Ask about Muffin"
+    },
+    {
+      "id": "33",
+      "name": "Chocolate Muffin",
+      "description": null,
+      "image": "/images/chocolate-muffins-with-chocolate-shavings.webp",
+      "alt": "Chocolate muffins with chocolate shavings",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20know%20when%20Chocolate%20Muffin%20will%20be%20available.",
+      "enquiryLabel": "Ask about Chocolate Muffin"
+    },
+    {
+      "id": "34",
+      "name": "Vanilla Marshmallow",
+      "description": null,
+      "image": "/images/pastel-marshmallows.webp",
+      "alt": "Pastel marshmallows",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20know%20when%20Vanilla%20Marshmallow%20will%20be%20available.",
+      "enquiryLabel": "Ask about Vanilla Marshmallow"
+    },
+    {
+      "id": "35",
+      "name": "Ghee Cake",
+      "description": null,
+      "image": "/images/golden-ghee-cake-slices-with-cashews.webp",
+      "alt": "Golden ghee cake slices with cashews",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20know%20when%20Ghee%20Cake%20will%20be%20available.",
+      "enquiryLabel": "Ask about Ghee Cake"
+    },
+    {
+      "id": "36",
+      "name": "Brownie Small",
+      "description": null,
+      "image": "/images/small-chocolate-brownie.webp",
+      "alt": "Small chocolate brownie",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20know%20when%20Brownie%20Small%20will%20be%20available.",
+      "enquiryLabel": "Ask about Brownie Small"
+    },
+    {
+      "id": "37",
+      "name": "Mushroom Marshmallow",
+      "description": null,
+      "image": "/images/pink-mushroom-shaped-marshmallows.webp",
+      "alt": "Pink mushroom-shaped marshmallows",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20know%20when%20Mushroom%20Marshmallow%20will%20be%20available.",
+      "enquiryLabel": "Ask about Mushroom Marshmallow"
+    },
+    {
+      "id": "38",
+      "name": "Strawberry Brownie",
+      "description": null,
+      "image": "/images/strawberry-brownie-with-chocolate-drizzle.webp",
+      "alt": "Strawberry brownie with chocolate drizzle",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20know%20when%20Strawberry%20Brownie%20will%20be%20available.",
+      "enquiryLabel": "Ask about Strawberry Brownie"
+    },
+    {
+      "id": "39",
+      "name": "Medium Brownie with Softy",
+      "description": null,
+      "image": "/images/brownie-topped-with-vanilla-soft-serve-and-chocolate-sauce.webp",
+      "alt": "Brownie topped with vanilla soft serve and chocolate sauce",
+      "enquiry": "https://wa.me/919995404043?text=Hi%20MADPOP%2C%20I%27d%20like%20to%20know%20when%20Medium%20Brownie%20with%20Softy%20will%20be%20available.",
+      "enquiryLabel": "Ask about Medium Brownie with Softy"
+    }
+  ]
+}

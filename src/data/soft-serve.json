@@ -1,0 +1,26 @@
+[
+  {
+    "image": "/images/vanilla-soft-serve.webp",
+    "alt": "Vanilla soft serve",
+    "cutout": "28",
+    "label": "Vanilla",
+    "description": "Smooth, creamy vanilla soft serve with golden caramel and a crunchy crumble.",
+    "photo": true
+  },
+  {
+    "image": "/images/chocolate-soft-serve.webp",
+    "alt": "Chocolate soft serve",
+    "cutout": "29",
+    "label": "Chocolate",
+    "description": "Rich chocolate soft serve with chocolate sauce, chunks and brownie crumble.",
+    "photo": true
+  },
+  {
+    "image": "/images/soft-serve-mix.webp",
+    "alt": "Soft serve mix",
+    "cutout": "30",
+    "label": "Mix",
+    "description": "The soft serve mix: vanilla and chocolate swirled together with popcorn, sweet corn and caramel.",
+    "photo": false
+  }
+]

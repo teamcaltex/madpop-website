@@ -1,0 +1,262 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEstablishment",
+    "name": "MADPOP",
+    "alternateName": "MADPOP Kozhikode",
+    "description": "Gourmet popcorn shop in Kozhikode (Calicut), Kerala with 54+ popcorn flavours, signature cheese sweet corn, soft serve and hot chocolate.",
+    "telephone": "+91-99954-04043",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Gokulam Galleria, Mavoor Road",
+      "addressLocality": "Kozhikode",
+      "addressRegion": "Kerala",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "10:00",
+        "closes": "22:00"
+      }
+    ],
+    "hasMap": "https://www.google.com/maps/place/madpop/data=!4m2!3m1!1s0x3ba65915d6347787:0xbe4e5cca6d63f18a?hl=en",
+    "sameAs": [
+      "https://www.instagram.com/madpop_llp/"
+    ],
+    "servesCuisine": [
+      "Popcorn",
+      "Sweet corn",
+      "Desserts",
+      "Snacks"
+    ],
+    "founder": {
+      "@type": "Person",
+      "name": "Anas Rahman"
+    },
+    "areaServed": "Kozhikode, Kerala",
+    "hasMenu": {
+      "@id": "/menu#madpop-menu"
+    },
+    "containedInPlace": {
+      "@type": "ShoppingCenter",
+      "name": "Gokulam Galleria",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Mavoor Road",
+        "addressLocality": "Kozhikode",
+        "addressRegion": "Kerala",
+        "addressCountry": "IN"
+      }
+    },
+    "@id": "/#madpop",
+    "url": "/",
+    "logo": "/images/brand-logo.webp",
+    "image": [
+      "/images/caramel-popcorn-in-a-yellow-and-white-striped-tub.webp",
+      "/images/madpop-signature-cheese-sweet-corn-cup.webp"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Menu",
+    "@id": "/menu#madpop-menu",
+    "name": "MADPOP Menu",
+    "inLanguage": "en-IN",
+    "hasMenuSection": [
+      {
+        "@type": "MenuSection",
+        "name": "Popcorn",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Classic Salted"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Tangy Tomato"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Tomato Chilli"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cheese"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Caramel"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Signature Caramel"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Caramel Almond"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Bacon & Cheddar"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Baileys & Cream"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Caramel & Peanuts"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Caramel Cashew"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Caramel Butterscotch Fudge"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Caramel Apple"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Caramel Pecan"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Golden Butter"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Butter Rum"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Caramel & Chocolate Candy"
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Sweet Corn",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Classic Salted"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Butter Salted"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Lemon Butter"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Chat Masala"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Spicy Mix"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Pepper"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cheese"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cheese Masala"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Chilli Cheese"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cheese Pepper"
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Soft Serve",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Vanilla Soft Serve"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Chocolate Soft Serve"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Soft Serve Mix"
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Desserts",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Choco Pie"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Muffin"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Chocolate Muffin"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Vanilla Marshmallow"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Ghee Cake"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Brownie Small"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Mushroom Marshmallow"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Strawberry Brownie"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Medium Brownie with Softy"
+          }
+        ]
+      }
+    ],
+    "url": "/menu",
+    "provider": {
+      "@id": "/#madpop"
+    }
+  }
+]

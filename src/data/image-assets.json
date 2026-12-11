@@ -1,0 +1,518 @@
+[
+  {
+    "src": "/images/favicon.svg",
+    "bytes": 109,
+    "width": 100,
+    "height": 100
+  },
+  {
+    "src": "/images/cutout-mask-a81149da8a1f.png",
+    "bytes": 6488,
+    "width": 120,
+    "height": 120
+  },
+  {
+    "src": "/images/cutout-mask-4ef6697c5f63.png",
+    "bytes": 6849,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-f1635b184a2f.png",
+    "bytes": 6447,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-02c11a66431b.png",
+    "bytes": 6315,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-89bfa8f67ac0.png",
+    "bytes": 6655,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-e617a9eac0eb.png",
+    "bytes": 6474,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-ffb7fbb3e956.png",
+    "bytes": 6305,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-aa4d50100d76.png",
+    "bytes": 6465,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-74e4a38dff04.png",
+    "bytes": 7291,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-b6da1cf62eaa.png",
+    "bytes": 6536,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-db9afc3130e4.png",
+    "bytes": 6257,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-1e0ebf09962a.png",
+    "bytes": 5781,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-28d02a54bb59.png",
+    "bytes": 6767,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-a7f67cef8919.png",
+    "bytes": 6698,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-d292fa3c4955.png",
+    "bytes": 6122,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-76db2144a549.png",
+    "bytes": 6493,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-1d79024e85ea.png",
+    "bytes": 5912,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-bdab797febd5.png",
+    "bytes": 6391,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-229653f4e97a.png",
+    "bytes": 5974,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-1fa91a7ab697.png",
+    "bytes": 5981,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-696d46225a1b.png",
+    "bytes": 7444,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-04af56a9b129.png",
+    "bytes": 6737,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-333a8da77b36.png",
+    "bytes": 6406,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-6ec9f3d3d6d5.png",
+    "bytes": 6897,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-58f1be71727e.png",
+    "bytes": 8493,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-f11b2897645b.png",
+    "bytes": 7328,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-5411294dc527.png",
+    "bytes": 10033,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-94aa4f525ba0.png",
+    "bytes": 68294,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/cutout-mask-de9e3e5ce1f7.png",
+    "bytes": 3027,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-c368e85b373e.png",
+    "bytes": 3537,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-1be141a437ce.png",
+    "bytes": 3053,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-8d6d3f5abec7.png",
+    "bytes": 23679,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/cutout-mask-fd0200d6bb86.png",
+    "bytes": 5784,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-e7e901db1000.png",
+    "bytes": 6071,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-b13e87f5e830.png",
+    "bytes": 5725,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-5edcf86ef46f.png",
+    "bytes": 3220,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-8aa278676032.png",
+    "bytes": 3329,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-78e7def0ab04.png",
+    "bytes": 5714,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-040bea0328b9.png",
+    "bytes": 3365,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/cutout-mask-83e386269fcf.png",
+    "bytes": 4490,
+    "width": 240,
+    "height": 240
+  },
+  {
+    "src": "/images/brand-logo.webp",
+    "bytes": 45516,
+    "width": 270,
+    "height": 240
+  },
+  {
+    "src": "/images/brand-logo-1a4316d4.webp",
+    "bytes": 47326,
+    "width": 640,
+    "height": 602
+  },
+  {
+    "src": "/images/caramel-popcorn-in-a-yellow-and-white-striped-tub.webp",
+    "bytes": 266700,
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "src": "/images/madpop-signature-cheese-sweet-corn-cup.webp",
+    "bytes": 271208,
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "src": "/images/chocolate-caramel-popcorn-tub-at-madpop-kozhikode.webp",
+    "bytes": 91376,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/cheese-sweet-corn.webp",
+    "bytes": 65302,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/soft-serve-mix.webp",
+    "bytes": 59766,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/hot-chocolate-with-marshmallows-at-madpop.webp",
+    "bytes": 39342,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/classic-salted-popcorn.webp",
+    "bytes": 54464,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/tangy-tomato-popcorn.webp",
+    "bytes": 73626,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/tomato-chilli-popcorn.webp",
+    "bytes": 88638,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/cheese-popcorn.webp",
+    "bytes": 67160,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/caramel-popcorn.webp",
+    "bytes": 72788,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/signature-caramel-popcorn.webp",
+    "bytes": 72902,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/caramel-almond-popcorn.webp",
+    "bytes": 80572,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/bacon-cheddar-popcorn.webp",
+    "bytes": 77656,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/baileys-cream-popcorn.webp",
+    "bytes": 81950,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/caramel-popcorn-and-peanuts-in-a-striped-tub.webp",
+    "bytes": 78528,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/caramel-cashew-popcorn-in-a-striped-tub.webp",
+    "bytes": 78062,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/caramel-butterscotch-fudge-popcorn-in-a-striped-tub.webp",
+    "bytes": 74742,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/caramel-apple-popcorn-in-a-striped-tub.webp",
+    "bytes": 81146,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/caramel-pecan-popcorn-in-a-striped-tub.webp",
+    "bytes": 85130,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/golden-butter-popcorn-in-a-striped-tub.webp",
+    "bytes": 70046,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/butter-rum-popcorn-in-a-striped-tub.webp",
+    "bytes": 73754,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/caramel-chocolate-candy-popcorn-in-a-striped-tub.webp",
+    "bytes": 80582,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/classic-salted-sweet-corn.webp",
+    "bytes": 54886,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/butter-salted-sweet-corn.webp",
+    "bytes": 52274,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/lemon-butter-sweet-corn.webp",
+    "bytes": 54940,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/chat-masala-sweet-corn.webp",
+    "bytes": 77542,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/spicy-mix-sweet-corn.webp",
+    "bytes": 82680,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/pepper-sweet-corn.webp",
+    "bytes": 80876,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/cheese-masala-sweet-corn.webp",
+    "bytes": 77694,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/chilli-cheese-sweet-corn.webp",
+    "bytes": 71278,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/cheese-pepper-sweet-corn.webp",
+    "bytes": 72670,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/vanilla-soft-serve.webp",
+    "bytes": 23894,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/chocolate-soft-serve.webp",
+    "bytes": 48136,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/chocolate-coated-choco-pie-with-a-cream-filling.webp",
+    "bytes": 54768,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/golden-vanilla-muffins.webp",
+    "bytes": 77514,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/chocolate-muffins-with-chocolate-shavings.webp",
+    "bytes": 99712,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/pastel-marshmallows.webp",
+    "bytes": 34892,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/golden-ghee-cake-slices-with-cashews.webp",
+    "bytes": 77782,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/small-chocolate-brownie.webp",
+    "bytes": 80376,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/pink-mushroom-shaped-marshmallows.webp",
+    "bytes": 52106,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/strawberry-brownie-with-chocolate-drizzle.webp",
+    "bytes": 81928,
+    "width": 900,
+    "height": 900
+  },
+  {
+    "src": "/images/brownie-topped-with-vanilla-soft-serve-and-chocolate-sauce.webp",
+    "bytes": 64616,
+    "width": 900,
+    "height": 900
+  }
+]
