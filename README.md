@@ -13,15 +13,19 @@ npm run dev
 
 Open http://localhost:3000. The catalogue supports direct links such as `/menu#sweet-corn`, `/menu#soft-serve`, and `/menu#desserts`. Old `/#details` links redirect to the catalogue.
 
-## Build and host on a Node.js server
+## Build and preview the static website
 
 ```sh
 npm ci
 npm run build
-npm run start -- --hostname 0.0.0.0 --port 3000
+npm run start -- --listen 3000
 ```
 
-Run the start command under your server's process manager, with HTTPS provided by your hosting platform or reverse proxy. Keep the build output, `public/`, and installed production dependencies together. Next.js serves the optimized images and self-hosted fonts; no database, API keys, or runtime Google Fonts requests are needed.
+`npm run build` exports the complete website into `out/`. The start command serves those files for local preview. Production hosting needs only `out/`, with clean URLs so `/menu` serves `menu.html`; it does not run Next.js or require a Node.js server. Images use the existing WebP artwork directly, and fonts are self-hosted. No database, API keys, runtime image optimizer, or runtime Google Fonts requests are needed.
+
+## Deploy on Vercel
+
+Import `teamcaltex/madpop-website` into the intended Vercel account and deploy the `main` branch. `vercel.json` selects the Next.js build, `out/` output directory, and clean URLs. Git pushes to `main` then rebuild and publish the static website. No environment variables or paid add-ons are required by the application.
 
 ## Edit content
 
@@ -60,7 +64,7 @@ npx playwright install chromium
 npm run test:e2e
 ```
 
-The browser tests run against a production server on port 3100 and cover desktop/mobile navigation, all product categories, image masks, enquiry links, flavour switching, keyboard tabs, FAQs, signature scrolling, and review navigation. To use an installed Google Chrome instead of Playwright's bundled Chromium, run `PLAYWRIGHT_CHANNEL=chrome npm run test:e2e`.
+The browser tests serve the exported files on port 3101 and cover desktop/mobile navigation, all product categories, image masks, enquiry links, flavour switching, keyboard tabs, FAQs, signature scrolling, and review navigation. To use an installed Google Chrome instead of Playwright's bundled Chromium, run `PLAYWRIGHT_CHANNEL=chrome npm run test:e2e`. To test a deployment instead of starting a local server, also set `PLAYWRIGHT_BASE_URL` to its HTTPS URL.
 
 To compare the running site with the original HTML at desktop, tablet, and phone sizes:
 

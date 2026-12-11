@@ -53,8 +53,8 @@ test("homepage delivers the original content and functioning local artwork", asy
     page.getByRole("heading", { name: "Gourmet popcorn. Made mad." }),
   ).toBeVisible();
   await expect(page.locator(".hero .pop")).toHaveAttribute(
-    "srcset",
-    /_next\/image/,
+    "src",
+    /^\/images\/.+\.webp$/,
   );
   await page
     .locator(".hero .pop")

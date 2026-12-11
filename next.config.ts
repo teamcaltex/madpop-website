@@ -1,10 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: "export",
   devIndicators: false,
-  images: { qualities: [75, 90] },
+  images: { unoptimized: true },
 };
 
 export default nextConfig;
