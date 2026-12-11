@@ -25,7 +25,7 @@ npm run start -- --listen 3000
 
 ## Deploy on Vercel
 
-Import `teamcaltex/madpop-website` into the intended Vercel account and deploy the `main` branch. `vercel.json` selects the Next.js build, `out/` output directory, and clean URLs. Git pushes to `main` then rebuild and publish the static website. No environment variables or paid add-ons are required by the application.
+Import `teamcaltex/madpop-website` into the intended Vercel account and deploy the `main` branch. `vercel.json` selects the Other (static site) preset, runs the Next.js build, and publishes `out/` with clean URLs. Git pushes to `main` then rebuild and publish the static website. No environment variables or paid add-ons are required by the application.
 
 ## Edit content
 
